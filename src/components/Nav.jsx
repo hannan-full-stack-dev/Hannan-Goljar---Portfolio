@@ -3,7 +3,7 @@ import { SITE } from '../data/site.js';
 
 const LINKS = [
   { id: 'projects', label: 'Projects' },
-  { id: 'credentials', label: 'Credentials' },
+  { id: 'services', label: 'Services' },
   { id: 'craft', label: 'Craft' },
   { id: 'contact', label: 'Contact' },
 ];

@@ -15,6 +15,7 @@ import { SITE } from './data/site.js';
 
 /* বাকি page গুলো দরকার হলে load হয় → প্রথম load অনেক দ্রুত */
 const Projects = lazy(() => import('./components/Projects.jsx'));
+const Services = lazy(() => import('./components/Services.jsx'));
 const Credentials = lazy(() => import('./components/Credentials.jsx'));
 const Craft = lazy(() => import('./components/Craft.jsx'));
 const Contact = lazy(() => import('./components/Contact.jsx'));
@@ -22,6 +23,7 @@ const Contact = lazy(() => import('./components/Contact.jsx'));
 const TITLES = {
   home: `${SITE.name} | ${SITE.role}`,
   projects: `Projects — ${SITE.name}`,
+  services: `Services — ${SITE.name}`,
   credentials: `Credentials — ${SITE.name}`,
   craft: `Craft & Skills — ${SITE.name}`,
   contact: `Contact — ${SITE.name}`,
@@ -84,6 +86,8 @@ export default function App() {
 
             <Suspense fallback={<PageLoader />}>
               {page === 'projects' && <Projects />}
+              {page === 'services' && <Services navigate={navigate} />}
+              {/* Certificate তৈরি হলে nav এ আবার { id: 'credentials', label: 'Credentials' } যোগ করুন */}
               {page === 'credentials' && <Credentials navigate={navigate} />}
               {page === 'craft' && <Craft />}
               {page === 'contact' && <Contact />}

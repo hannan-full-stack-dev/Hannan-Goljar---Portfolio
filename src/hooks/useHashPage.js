@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 
-export const PAGES = ['home', 'projects', 'credentials', 'craft', 'contact'];
+export const PAGES = ['home', 'projects', 'services', 'credentials', 'craft', 'contact'];
 
 const read = () => {
   const h = window.location.hash.replace(/^#\/?/, '');
