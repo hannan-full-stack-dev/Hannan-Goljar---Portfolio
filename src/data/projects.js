@@ -1,6 +1,6 @@
-/* ==========================================================================
+/* 
    PROJECTS DATA
-   ========================================================================== */
+    */
 
 export const featuredProject = {
   id: "featured-1",
@@ -47,5 +47,17 @@ export const archiveProjects = [
     image: "/images/Jatra-1.png",
     githubLink: "https://github.com/hannan-full-stack-dev/jatra-bangladesh-ticket-booking",
     liveLink: "https://jatra-bangladesh-ticket-booking.vercel.app/"
+  },
+  {
+    id: "featured-4",
+    title: "Analyze Pro",
+     scopeText: "AnalyzePro is a responsive sales analytics dashboard for a Bangladeshi e-commerce business, turning 1,000 orders and 200 customers into KPI cards, interactive charts, and searchable data tables, with light and dark themes and no backend required.",
+    techText: "Engineered with React 18, TypeScript, Vite 6, Tailwind CSS 3, TanStack Query for async data, TanStack Table for sorting, filtering and pagination, Recharts for data visualization, React Router v7, and date-fns. Uses a typed mock API layer with simulated network latency and a CSS-variable design token system that drives both themes.",
+    overview: "Delivers an Overview page with period-over-period KPI cards, a daily/weekly revenue area chart, category, order-status and division breakdowns, and a date range filter; an Orders table with search, status filtering, column visibility, sorting, pagination and CSV export; and a Customers page with segments and a growth chart. Includes loading, empty and error states, a slide-in mobile menu, and taka (৳) currency formatting.",
+    impact: "Demonstrates type-safe, data-heavy UI engineering and a backend-ready architecture, where the isolated API layer can be swapped for a real REST API without touching UI components. A single token file keeps charts and components consistent across light and dark mode, with keyboard-accessible controls, ARIA labels and reduced-motion support.",
+    tags: ["React 18", "TypeScript", "Tailwind CSS", "TanStack Query", "Recharts"],
+    image: "/images/analyzepro.png",
+    githubLink: "https://github.com/hannan-full-stack-dev/Analytics-Dashboard",
+    liveLink: "https://analyze-pro-sepia.vercel.app/"
   }
 ];
