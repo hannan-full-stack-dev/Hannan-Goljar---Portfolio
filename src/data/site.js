@@ -1,26 +1,16 @@
-/* ==========================================================================
-   SITE CONFIG  —  সব personal info এক জায়গায়।
-   নিচের  TODO  লাইনগুলো আপনার নিজের তথ্য দিয়ে বদলান, আর কোথাও হাত দিতে হবে না।
-   ========================================================================== */
+/* 
+   SITE CONFIG  —  সব personal info এক জায়গায়
+    */
 
 export const SITE = {
   name: 'Hannan Goljar',
   role: 'Full Stack Developer',
   tagline: 'I build modern, responsive web applications from idea to deployment.',
-
-  // TODO: আপনার আসল email দিন (Contact page + footer এ ব্যবহার হয়)
   email: 'hghannan2@gmail.com',
-
-  // TODO: resume.pdf ফাইলটা  public/  folder এ রাখুন (public/resume.pdf)
-  resumeUrl: '/resume.pdf',
-
-  // TODO: GitHub username দিলে About section এ আসল contribution graph দেখাবে।
-  // ফাঁকা রাখলে শুধু decorative graph দেখাবে (কোনো fake সংখ্যা ছাড়া)।
+  resumeUrl: '/files/My-CV.pdf',
+ // TODO: GitHub username 
   githubUsername: 'hannan-full-stack-dev',
 
-  // TODO (optional): https://formspree.io এ free form বানিয়ে endpoint বসান,
-  // যেমন 'https://formspree.io/f/xxxxxxx'  — তাহলে contact form সরাসরি আপনার inbox এ যাবে।
-  // ফাঁকা রাখলে visitor এর email app খুলবে (mailto fallback)।
   formEndpoint: '',
 
   location: {
@@ -31,17 +21,18 @@ export const SITE = {
     timeZone: 'Asia/Dhaka',
   },
 
-  // TODO: নিজের profile link গুলো দিন। যেটা ফাঁকা ('') রাখবেন সেটা site থেকে লুকিয়ে যাবে।
+  // TODO: নিজের profile link 
   socials: {
     github: 'https://github.com/hannan-full-stack-dev',
     linkedin: 'https://www.linkedin.com/in/hannan-full-stack-dev/',
+    resume: '/files/My-CV.pdf',
     twitter: 'https://x.com/hannan__dev',
     facebook: 'https://www.facebook.com/hannan.full.stack.dev',
     discord: 'https://discord.com/users/1401421015686451202',
   },
 };
 
-/* Home page এর "Experience & Training" timeline — নিজের মতো edit করুন */
+/* Home page এর "Experience & Training" timeline */
 export const EXPERIENCE = [
   {
     id: 'dipti',

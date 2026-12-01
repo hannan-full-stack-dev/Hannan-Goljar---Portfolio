@@ -28,7 +28,7 @@ function seededLevels(count, seed = 20260101) {
   return Array.from({ length: count }, () => levels[Math.floor(rand() * levels.length)]);
 }
 
-/* SITE.githubUsername দিলে আসল contribution data আনে; ব্যর্থ হলে decorative graph-ই থাকে */
+/* SITE.githubUsername */
 function useGithubContributions(username) {
   const [data, setData] = useState(null);
 

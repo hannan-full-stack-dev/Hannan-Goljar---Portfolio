@@ -14,6 +14,35 @@ function useClock() {
   return `${pad(time.getHours())} : ${pad(time.getMinutes())} : ${pad(time.getSeconds())}`;
 }
 
+/* PDF link e click korle download na hoye browser er viewer e inline khulbe */
+function openLink(e, url) {
+  if (!url.toLowerCase().endsWith('.pdf')) return; // PDF na hole normal link
+
+  e.preventDefault();
+
+  // click er shathe shathe tab khulte hobe, nahole popup block hoy
+  const win = window.open('', '_blank');
+  if (!win) {
+    window.location.href = url; // popup block hole same tab e
+    return;
+  }
+
+  fetch(url)
+    .then((res) => {
+      const type = res.headers.get('content-type') || '';
+      // file na paile server home page (HTML) pathay — shetar jonno check
+      if (!res.ok || !type.includes('pdf')) throw new Error('Not a PDF');
+      return res.blob();
+    })
+    .then((blob) => {
+      const pdf = new Blob([blob], { type: 'application/pdf' });
+      win.location.href = URL.createObjectURL(pdf);
+    })
+    .catch(() => {
+      win.location.href = url; // fail korle normal link
+    });
+}
+
 export default function ExperienceSection() {
   const clock = useClock();
 
@@ -27,6 +56,7 @@ export default function ExperienceSection() {
             href={url}
             target={url.startsWith('mailto:') ? undefined : '_blank'}
             rel="noreferrer noopener"
+            onClick={(e) => openLink(e, url)}
             className="flip-card"
             data-tooltip={label}
             aria-label={label}
